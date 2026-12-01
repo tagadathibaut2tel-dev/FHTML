@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>En construction</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background-color: #000000;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      font-size: 3rem;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>cette page est en cours de construction</h1>
+</body>
+</html>
