@@ -1,6 +1,7 @@
 # FHTML
 
 **FHTML** est un langage de programmation destiné à simplifier la création de sites web. Son objectif est de rendre le développement web plus accessible grâce à une syntaxe en français, tout en conservant les possibilités du HTML, du CSS et du JavaScript.
+il sert aussi a ce que ma mère comprenne quand je lui explique ce que je fait 
 
 ## Présentation
 
