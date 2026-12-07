@@ -7,11 +7,11 @@ il sert aussi a ce que ma mère comprenne quand je lui explique ce que je fait
 
 FHTML cherche à réunir plusieurs technologies web dans un seul langage :
 
-- **HTML** pour structurer les pages.
-- **CSS** pour gérer leur apparence.
-- **JavaScript** pour ajouter des fonctionnalités et de l'interactivité.
+- **HTML** 
+- **CSS** 
+- **JavaScript** 
 
-Le langage utilise des instructions en français et s'inspire notamment de Python pour certaines de ses constructions.
+Le langage utilise des instructions en français et ressemble a du Python dans les grandes lignes.
 
 ## Objectifs du projet
 
@@ -21,6 +21,9 @@ Le langage utilise des instructions en français et s'inspire notamment de Pytho
 - Fonctionner directement dans un navigateur.
 - Permettre une utilisation hors ligne.
 - Compiler les fichiers FHTML en fichiers HTML classiques.
+
+## Point négatifs
+il dois pas être franchement très pratique pour ceux qui parlent pas français
 
 ## Fonctionnement prévu
 
@@ -37,7 +40,7 @@ Le résultat pourra ensuite être ouvert dans un navigateur comme n'importe quel
 
 ```fhtml
 nom = ("Tibo").
-age = (15).
+age = (23).
 ```
 
 ### Affichage
@@ -55,14 +58,15 @@ journal = ("Message de test").
 ### Conditions
 
 ```fhtml
-si = (age >= 15)
-    afficher = ("Tu as 15 ans ou plus").
+si = (note >= 15)
+    afficher = ("c'est bien").
 sinon
-    afficher = ("Tu as moins de 15 ans").
+    afficher = ("c'est moins bien").
 fin
 ```
 
 Les conditions peuvent également utiliser `sinon si`, ainsi que les opérateurs `ET`, `OU` et `NON`.
+mais aussi les conditions basiques tels que `<` , `>` , `>=` , `!=` etc ...
 
 ### Boucles
 
@@ -73,7 +77,7 @@ fin
 ```
 
 ```fhtml
-tant_que = (vie > 0)
+tant_que = (Points_de_vie > 0)
     afficher = ("En jeu").
 fin
 ```
@@ -89,7 +93,7 @@ fin
 ### Fonctions
 
 ```fhtml
-fonction saluer(nom)
+fonction dire_bonjour (nom)
     afficher = ("Bonjour " + nom).
 fin
 
@@ -109,6 +113,83 @@ fin
 nombre = (calculer()).
 ```
 
-### Sortir des variables
+### Sortir des variables 
 
-L'instruction `sort
+L'instruction `sortir` permet de rendre accessibles à l'extérieur d'une fonction des variables créées à l'intérieur de celle-ci. 
+
+```fhtml
+fonction preparer() 
+    score = (100). 
+    niveau = (5). 
+    pseudo = ("Tibo"). 
+ 
+    sortir = (score, niveau, pseudo). 
+fin 
+ 
+preparer(). 
+ 
+afficher = (score). 
+afficher = (niveau). 
+afficher = (pseudo).
+```
+
+Une variable ne peut être sortie qu'une seule fois dans une même fonction. Elle doit également avoir été définie dans cette fonction. 
+
+Si une variable sortie porte le même nom qu'une variable globale existante, sa valeur globale est remplacée. 
+
+### Intégration JavaScript 
+
+FHTML prévoit une intégration hybride de JavaScript : 
+
+- Des commandes simplifiées en français pour les opérations courantes. 
+
+- La possibilité d'écrire directement du JavaScript pour les fonctionnalités plus avancées. 
+
+### Architecture prévue du compilateur 
+
+Le compilateur est conçu autour de plusieurs étapes : 
+
+Lexer : analyse les caractères et reconnaît les instructions. 
+
+- Parser : vérifie la structure et construit une représentation du programme. 
+
+- Analyse sémantique : vérifie les variables, les fonctions et les règles du langage. 
+
+- Génération : produit le HTML, le CSS et le JavaScript. 
+
+- Exportation : génère le fichier HTML final. 
+
+### État du projet 
+
+FHTML est actuellement en phase de développement. 
+
+La syntaxe et l'architecture du langage va peut être changer . Les exemples montré dans ce README sont des exemples de règles définies et peuvent ne pas fonctionner dans le compilateur etant donné que celui ci n'est pas encore fini ( il est en conception .). 
+
+### Technologies qui seront utilisé . 
+
+Le compilateur est prévu pour fonctionner avec : 
+
+- HTML 
+
+- CSS 
+
+- JavaScript natif 
+
+L'objectif est de limiter les dépendances externes afin de faciliter son utilisation sur différents ordinateurs. 
+
+### Licence 
+
+MIT
+
+en gros vous pouvez :
+
+- Utiliser FHTML gratuitement.
+- Modifier le code. (créer un fork et l'editer . Bon après c'est un peut le principe de l'open source )
+- Créer vôtre propre version.
+- Redistribuer vôtre version.
+- Utiliser FHTML même dans des projets commerciaux.
+ 
+
+FHTML — Le développement web en français. 
+
+ 
