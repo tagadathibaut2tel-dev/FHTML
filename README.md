@@ -1,54 +1,113 @@
-# FHTML-compilateur
+# FHTML
 
+**FHTML** est un langage de programmation destiné à simplifier la création de sites web. Son objectif est de rendre le développement web plus accessible grâce à une syntaxe en français, tout en conservant les possibilités du HTML, du CSS et du JavaScript.
 
-nouveau projet : 
-création d'un nouveaux language de programation : le FHTML .
+## Présentation
 
+FHTML cherche à réunir plusieurs technologies web dans un seul langage :
 
+- **HTML** pour structurer les pages.
+- **CSS** pour gérer leur apparence.
+- **JavaScript** pour ajouter des fonctionnalités et de l'interactivité.
 
-# son but : 
-être un language de programation français et facile qui mélange le HTML, le CSS et le JS de façon a créer une page web simplement et sans avoir de grande connaissance en programation . (il est fortement inspiré du python car je trouve que c'est un trés bon language pour débuter et qu'il est très facile )
+Le langage utilise des instructions en français et s'inspire notamment de Python pour certaines de ses constructions.
 
+## Objectifs du projet
 
+- Proposer une syntaxe simple et compréhensible.
+- Permettre de créer des pages web sans maîtriser directement HTML, CSS et JavaScript.
+- Éviter l'installation de logiciels supplémentaires.
+- Fonctionner directement dans un navigateur.
+- Permettre une utilisation hors ligne.
+- Compiler les fichiers FHTML en fichiers HTML classiques.
 
-# avantage : 
-ne nécessite pas de tellechargement de logiciel , est facile a apprendre car il a pour but d'être intuitif , peut fonctionner hors connexion .
+## Fonctionnement prévu
 
+Le fonctionnement repose sur deux éléments :
 
+1. Un fichier `.fhtml` contenant le code source.
+2. Un compilateur qui transforme ce code en HTML, CSS et JavaScript.
 
-# inconvénient :
-pas fous pour ceux qui parlent pas francais .
+Le résultat pourra ensuite être ouvert dans un navigateur comme n'importe quelle page web.
 
+## Aperçu de la syntaxe
 
+### Variables
 
-# principe de fonctionnement :
-il vous suffit de coder vôtre site puis de le mettre au format de fichier .FHTML , en suite telleversser le dans le compilateur (voire recources et lien utile en bas du doccument. ) il compilera vôtre code vers le format .HTML . 
-je ferait un site dédié au compilateur qui permet de l'utiliser en ligne mais aussi de le tellecharger pour l'utiliser en local (hors connexion) 
+```fhtml
+nom = ("Tibo").
+age = (15).
+```
 
+### Affichage
 
+```fhtml
+afficher = ("Bonjour !").
+alerte = ("Bienvenue !").
+journal = ("Message de test").
+```
 
-# exemple de syntaxe :
+- `afficher` affiche un message sur la page.
+- `alerte` ouvre une fenêtre d'alerte.
+- `journal` écrit un message dans la console.
 
-bouton = ["ce qui est ecris sur le bouton " ; couleur = (R,V,B) ; largeur = en px ; hauteur = en px ; position = (X;Y) ] ; <= le point virgule note la fin d'une ligne
+### Conditions
 
+```fhtml
+si = (age >= 15)
+    afficher = ("Tu as 15 ans ou plus").
+sinon
+    afficher = ("Tu as moins de 15 ans").
+fin
+```
 
-// ceci est pour mettre un commentaire 
+Les conditions peuvent également utiliser `sinon si`, ainsi que les opérateurs `ET`, `OU` et `NON`.
 
+### Boucles
 
-note : les indicateur comme position ou couleur peuvent etre mis dans l'ordre souaité 
-note 2 : ici le HTML , CSS et java script sont mélangé entre eux
+```fhtml
+répéter = (5)
+    afficher = ("Bonjour").
+fin
+```
 
+```fhtml
+tant_que = (vie > 0)
+    afficher = ("En jeu").
+fin
+```
 
+```fhtml
+nombres = ([1, 2, 3])
 
-# pour_deffinir_une_variable :
+pour chaque nombre dans (nombres)
+    afficher = (nombre).
+fin
+```
 
-nom de la variable = (valeur)
+### Fonctions
 
+```fhtml
+fonction saluer(nom)
+    afficher = ("Bonjour " + nom).
+fin
 
-note 3 :j'essayerait de faire en sorte que les variables prennent en charge le texte aussi bien que les valeures il suffit de mettre le texte entre guillemets 
+saluer("Tibo").
+```
 
+### Retourner une valeur
 
+L'instruction `retourner` permet de renvoyer une valeur et de terminer l'exécution de la fonction.
 
-# recources et lien utile :
-compilateur  :   (en cours de developpement) https://tagadathibaut2tel-dev.github.io/FHTML-compilateur-/
-depot github :   https://github.com/tagadathibaut2tel-dev/FHTML-compilateur-
+```fhtml
+fonction calculer()
+    resultat = (10).
+    retourner resultat.
+fin
+
+nombre = (calculer()).
+```
+
+### Sortir des variables
+
+L'instruction `sort
