@@ -23,7 +23,7 @@ Le langage utilise des instructions en français et ressemble à du Python dans 
 - Compiler les fichiers FHTML en fichiers HTML classiques.
 
 ## Point négatifs
-il dois pas être franchement très pratique pour ceux qui parlent pas français
+il ne doit pas être franchement très pratique pour ceux qui parlent pas français
 
 ## Fonctionnement prévu
 
